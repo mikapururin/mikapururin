@@ -10,4 +10,4 @@
 ![](https://pin.it/2ne4Fhjzg)
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31ree5m543w4g2j3htuoj7snz4xe&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=be38f3)](https://github.com/kittinan/spotify-github-profile)
 
-![](https://external-media.spacehey.net/media/sCwGilsmRJISdP6mMDEZCAqu85kEpjpIjzjehregBhQU=/https://64.media.tumblr.com/9d900d54764a6d864e89df5673ced854/f46461ee0f2953e2-5b/s540x810/8521dace6147263b2edf1f8c4425298c20005b88.pnj<img)
+![](https://external-media.spacehey.net/media/sxKtPR2CviSfS5k6-yfIB1YdfuNFo1imh-RgxDrGLUaw=/https://wilardo.crd.co/assets/images/gallery31/e5a04961_original.png?v=87117d4a)
