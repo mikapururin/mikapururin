@@ -1,1 +1,1 @@
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31ree5m543w4g2j3htuoj7snz4xe&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=be38f3)](https://github.com/kittinan/spotify-github-profile)
+
